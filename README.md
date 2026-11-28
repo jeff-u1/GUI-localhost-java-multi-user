@@ -7,7 +7,8 @@ create a directory named public
 
 requirements** 
 **javac compiler
-
+or use acode apk from playstore
+run it through its terminal
 
 follow this steps
 1 mkdir public
