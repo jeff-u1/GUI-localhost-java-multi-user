@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bank System</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<main>
+  <h1>Bank System</h1>
+  <p class="sub">Create an account or log in to manage your money.</p>
+  <p class="msg {{cls}}" role="status">{{message}}</p>
+
+  <form class="card" method="post" action="/create">
+    <h2>Create account</h2>
+    <label for="c-name">User name</label>
+    <input id="c-name" name="name" autocomplete="name" required>
+    <label for="c-dep">Starting deposit</label>
+    <input id="c-dep" name="deposit" type="number" inputmode="decimal" min="0" step="0.01" required>
+    <label for="c-email">Email</label>
+    <input id="c-email" name="email" type="email" autocomplete="email" required>
+    <label for="c-pass">Password</label>
+    <input id="c-pass" name="password" type="password" autocomplete="new-password" required>
+    <button class="primary" type="submit">Create account</button>
+  </form>
+
+  <form class="card" method="post" action="/login">
+    <h2>Log in</h2>
+    <label for="l-email">Email</label>
+    <input id="l-email" name="email" type="email" autocomplete="email" required>
+    <label for="l-pass">Password</label>
+    <input id="l-pass" name="password" type="password" autocomplete="current-password" required>
+    <button class="primary" type="submit">Log in</button>
+  </form>
+</main>
+</body>
+</html>
